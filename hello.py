@@ -12,3 +12,7 @@ print(name +  loves  + colour)
 birth_year = input(birth_year? )
 age = 2025 - int(birth_year)
 print(age)
+First_name = zipporah
+Last_name = akande
+Message = f'{First_name} {[Last_name]} is a coder'
+
